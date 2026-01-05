@@ -1,17 +1,35 @@
 # Welcome: Sending your own Webhook message!
-Welcome, you can find everything(*) to know about this repository. We are not responsible for what is sent, just know that we will take action to block you if you attempt to Ddos or otherwise disrupt services using this repository. Feel feel free to use this rep with permission and credit.
+Welcome, you can find everything(*) to know about this repository. We are not responsible for what is sent, just know that we will take action to block you if you attempt to Ddos or otherwise disrupt services using this repository. Feel feel free to use this repo with permission and credit.
 ## What is this?
 A way to stylistically send messages using a webhook
-## How to use
 
+***
+
+## How to use
 1) create a worker or something similar to execute the `worker.js` script when contacted(or otherwise)
 2) use `index2.html` to reach that service. Replace `https://example.com` with a way to contact/run worker.js
 3) be aware of rate limits and have fun(within reason).
-### Notes about how to use
+**Notes**: 
 - `worker.js` uses an environment variable to get its webhook url
 - `worker.js` uses a default username, which you may want to change to say a custom thing
 > - in the fetch statement, change the username to change the name
 - you will need your **own** webhook.
 
 ## Supported features
-- sending messages
+- sending message and embeds
+- custom avatar url
+## Customization options
+### worker.js
+- custom avatar url, custom webhook name and supports customization that index2.html supports
+### index2.html(the interface)
+- custom message content, custom embed titles, descriptions, colors and the option to send an embed or not to.
+
+***
+## Documentation
+THe current version is v0.0.02. 
+### Definitions:
+- the interface is index2.html
+- the worker is the worker.js script
+### Miscellaneous Notes 
+- both scripts are designed to work together, however you can combine them into one html file(however, you will need to change the code and we are not responsible if something breaks)
+- feel free to report improvements.issues on this github repo 
