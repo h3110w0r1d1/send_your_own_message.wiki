@@ -5,7 +5,7 @@ Ah embeds, so many amazing options to choose from to spice up your messages. So,
 
 ## Worker Options
 ### **REQUIRED**-embed boolean
-This is a boolean which for the worker comes from the url parameter `em`, which accepts a boolean true or false value. When true, an embed will be included with the message. when false, there will be __no__ embed(but still may have a message)
+This is a boolean which for the worker comes from the url parameter ``em``, which accepts a boolean true or false value. When true, an embed will be included with the message. when false, there will be __no__ embed(but still may have a message)
 ### Title(required)
 A title is required for all embeds. If a title is missing, the embed and message will **not** send. The worker url parameter is `emt` and accepts a string 
 ### Description(optional)
@@ -17,13 +17,13 @@ Have a bar of a certain color on the side of your embed(this is how discord rend
 
 ## Interface Options
 ### Embed Details area
- A place where all the options to create your embed are stored. This will hide embed creatin options until you click on it. YOu can click on it again to hide it.
+ A place where all the options to create your embed are stored. This will hide embed creation options until you click on it. YOu can click on it again to hide it.
 ### Embed Checkbox
-    THis checkbox must be checked for an embed to be sent. It is the checkbox next to the label `enable an embed for this message`(clicking on the label also works).
+This checkbox must be checked for an embed to be sent. It is the checkbox next to the label enable an embed for this message(clicking on the label also works).
 ### Title(required)
-    A title is required for all embeds. If a title is missing, the embed and message will **not** send. TO create a title, put your title into the textbox to the right of the `Title:` text in the Embeds Detail area.
+A title is required for all embeds. If a title is missing, the embed and message will **not** send. TO create a title, put your title into the textbox to the right of the `Title:` text in the Embeds Detail area.
 ### Description(optional)
-    A description of the embed. Due to discord limitations, the limit is 2,000 characters. To create a description, put your description into the textbox to the right of the `Description(Optional):` text in the Embeds Detail area
+A description of the embed. Due to discord limitations, the limit is 2,000 characters. To create a description, put your description into the textbox to the right of the `Description(Optional):` text in the Embeds Detail area
 ### Embed Color Selector
 Have a bar of a certain color on the side of your embed(this is how discord renders it). Select your color and hit send.
 | Version number  | Where to find it |
