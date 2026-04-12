@@ -11,6 +11,11 @@ A way to stylistically send messages using a webhook
 3) be aware of rate limits and have fun(within reason).
 **Notes**: 
 - `worker.js` uses an environment variable to get its webhook url
+-  `worker.js` uses a default nasa image as it's avatar
+> | version  | url provider |
+| -------- | -------- |
+| <1.0.0 | api.nasa.gov |
+| 1.0.0/1.0.0a | live.staticflickr.com |
 - `worker.js` uses a default username, which you may want to change to say a custom thing
 > - in the fetch statement, change the username to change the name
 - you will need your **own** webhook.
